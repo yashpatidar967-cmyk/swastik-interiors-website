@@ -1,0 +1,198 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>About Us — Swastik Interiors | Koregaon Park Architectural Atelier</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:wght@300;400;500;600;700&amp;family=Metrophobic&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="./assets/atelier.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "luxury-gold": "#C4A46B",
+          "gold-light": "#EED8A1",
+          "gold-dark": "#8A6D3B",
+          "obsidian": "#0A0A0A",
+          "charcoal-dark": "#121212",
+          "bronze-border": "#342C24",
+          "surface-luxury": "#151413"
+        },
+        fontFamily: {
+          "display-hero": ["Bodoni Moda", "serif"],
+          "headline-lg": ["Bodoni Moda", "serif"],
+          "headline-md": ["Bodoni Moda", "serif"],
+          "headline-sm": ["Bodoni Moda", "serif"],
+          "body-lg": ["Hanken Grotesk", "sans-serif"],
+          "body-md": ["Hanken Grotesk", "sans-serif"],
+          "body-sm": ["Hanken Grotesk", "sans-serif"],
+          "label-caps": ["Metrophobic", "sans-serif"]
+        }
+      }
+    }
+  };
+</script>
+</head>
+<body class="bg-[#090909] text-[#EFEBE4] antialiased selection:bg-[#C4A46B] selection:text-[#090909] font-body-md overflow-x-hidden">
+<div aria-hidden="true" id="scroll-progress-bar"></div>
+<div aria-hidden="true" id="atelier-cursor"><span class="cursor-label">VIEW</span></div>
+
+<header class="fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 bg-[#0A0A0A]/90 backdrop-blur-xl border-b border-[#C4A46B]/25" id="site-header">
+  <div class="max-w-[1560px] mx-auto px-5 sm:px-10 lg:px-14 h-24 flex items-center justify-between gap-6 transition-all duration-300" id="header-inner">
+    <a class="flex items-center group py-2" href="./index.html"><img alt="Swastik Interiors Atelier Monogram" class="h-12 w-auto object-contain filter drop-shadow-[0_2px_12px_rgba(196,164,107,0.3)] group-hover:scale-[1.02] transition-transform duration-300" src="./assets/logo-dark.svg"></a>
+    <nav class="hidden xl:flex items-center gap-9" id="primary-nav">
+      <a class="nav-link font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] hover:text-[#EED8A1] pb-1 transition-all duration-300" data-path="home" href="./index.html">Home</a>
+      <a aria-current="page" class="nav-link is-active font-label-caps text-xs uppercase tracking-[0.24em] text-[#C4A46B] font-semibold pb-1 transition-all duration-300" data-path="about-us" href="./about.html">About Us</a>
+      <a class="nav-link font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] hover:text-[#EED8A1] pb-1 transition-all duration-300" data-path="services" href="./services.html">Services</a>
+      <a class="nav-link font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] hover:text-[#EED8A1] pb-1 transition-all duration-300" data-path="projects" href="./projects.html">Projects</a>
+      <a class="nav-link font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] hover:text-[#EED8A1] pb-1 transition-all duration-300" data-path="contact-us" href="./contact.html">Contact Us</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a class="btn-luxury-primary relative inline-flex items-center gap-2.5 px-5 sm:px-6 py-3 sm:py-3.5 bg-gradient-to-r from-[#C4A46B] via-[#DFBF85] to-[#B38F54] text-[#0A0A0A] font-label-caps text-xs uppercase tracking-[0.22em] font-bold shadow-[0_0_20px_rgba(196,164,107,0.35)] hover:shadow-[0_0_30px_rgba(196,164,107,0.6)] hover:brightness-110 transition-all duration-300" data-magnetic="0.22" href="./contact.html">
+        <span class="w-1.5 h-1.5 bg-[#0A0A0A] rounded-full animate-ping"></span>
+        <span>Contact Us</span>
+      </a>
+      <button aria-expanded="false" aria-label="Toggle Menu" class="xl:hidden w-11 h-11 border border-[#C4A46B]/40 text-[#EED8A1] flex items-center justify-center" id="mobile-menu-toggle" type="button">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="hidden xl:hidden bg-[#0A0A0A]/95 border-t border-[#342C24] px-6 py-5 space-y-3" id="mobile-nav-drawer">
+    <a class="block font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] py-2" href="./index.html">Home</a>
+    <a class="block font-label-caps text-xs uppercase tracking-[0.24em] text-[#EED8A1] py-2" href="./about.html">About Us</a>
+    <a class="block font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] py-2" href="./services.html">Services</a>
+    <a class="block font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] py-2" href="./projects.html">Projects</a>
+    <a class="block font-label-caps text-xs uppercase tracking-[0.24em] text-[#B8AEA2] py-2" href="./contact.html">Contact Us</a>
+  </div>
+</header>
+
+<main class="relative z-10 pt-24">
+  <section class="relative py-24 lg:py-32 border-b border-[#342C24] overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img alt="Swastik Interiors Atelier Salon" class="w-full h-full object-cover scale-105 filter brightness-[0.42] contrast-[1.08]" id="hero-parallax-media" src="./assets/penthouse-living-calacatta.png">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#090909] via-[#090909]/70 to-[#090909]/60"></div>
+    </div>
+    <div class="max-w-[1560px] mx-auto px-5 sm:px-10 lg:px-14 relative z-10">
+      <div class="hero-stagger flex items-center gap-3 mb-5" style="--hero-delay: 80ms">
+        <div class="w-8 h-[1px] bg-[#C4A46B]"></div>
+        <span class="font-label-caps text-xs uppercase tracking-[0.28em] text-[#C4A46B] font-semibold">THE ATELIER • EST. KOREGAON PARK</span>
+      </div>
+      <h1 class="hero-stagger font-display-hero text-4xl sm:text-6xl lg:text-7xl text-[#FAF7F2] font-normal leading-[1.08] max-w-4xl mb-6" style="--hero-delay: 180ms">
+        Designing Spaces.<br><span class="gold-foil-text italic font-serif">Defining Lifestyles.</span>
+      </h1>
+      <p class="hero-stagger max-w-2xl text-base sm:text-lg text-[#D2C8BA] font-light leading-relaxed" style="--hero-delay: 280ms">
+        Headquartered in Koregaon Park, Pune, Swastik Interiors is a multidisciplinary architectural and interior couture atelier crafting bespoke private estates, sky penthouses, and executive sanctuaries across Western India.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-24 lg:py-32 bg-[#0B0B0B] border-b border-[#342C24] relative overflow-hidden">
+    <div class="max-w-[1560px] mx-auto px-5 sm:px-10 lg:px-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="lg:col-span-6">
+          <div class="relative min-h-[460px] border border-[#C4A46B]/35 overflow-hidden group sheen-card" data-cursor-badge="ATELIER" data-reveal="curtain">
+            <img alt="Swastik Interiors Pune Penthouse Calacatta Living" class="w-full h-[480px] object-cover group-hover:scale-105 transition-transform duration-700" data-img-parallax="20" src="./assets/penthouse-living-watermarked.png">
+            <div class="corner-bracket-tl"></div><div class="corner-bracket-br"></div>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="flex items-center gap-3 mb-4" data-reveal="up">
+            <div class="w-6 h-[1px] bg-[#C4A46B]" data-reveal="rule"></div>
+            <span class="font-label-caps text-xs uppercase tracking-[0.28em] text-[#C4A46B]">OUR HERITAGE</span>
+          </div>
+          <h2 class="font-display-hero text-3xl sm:text-5xl text-[#FAF7F2] mb-6" data-reveal="mask">
+            <span class="mask-inner">Where Architectural Rigor Meets <span class="italic font-serif text-[#EED8A1]">Tactile Opulence.</span></span>
+          </h2>
+          <p class="text-base text-[#C8BFB3] font-light leading-relaxed mb-6" data-reveal="up" style="--reveal-delay: 100ms">
+            Every residence commissioned at our Koregaon Park studio begins with an intimate dialogue—studying natural light trajectories, art collections, entertaining rituals, and acoustic serenity.
+          </p>
+          <p class="text-sm sm:text-base text-[#9A8E7E] font-light leading-relaxed mb-10" data-reveal="up" style="--reveal-delay: 160ms">
+            With our dedicated Pune joinery workshop and direct quarry partnerships in Italy, we eliminate the friction between concept sketches and final white-glove handover.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 border-y border-[#342C24] py-8 mb-8" data-reveal="up" style="--reveal-delay: 220ms">
+            <div>
+              <div class="font-display-hero text-3xl text-[#FAF7F2]"><span class="count-up" data-count-to="180">180</span><span class="text-[#C4A46B]">+</span></div>
+              <div class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-[#8A7F72] mt-1">Residences</div>
+            </div>
+            <div>
+              <div class="font-display-hero text-3xl text-[#FAF7F2]">₹<span class="count-up" data-count-to="500">500</span><span class="text-[#C4A46B] text-base">Cr+</span></div>
+              <div class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-[#8A7F72] mt-1">Assets Realized</div>
+            </div>
+            <div>
+              <div class="font-display-hero text-3xl text-[#FAF7F2]"><span class="count-up" data-count-to="200">200</span><span class="text-[#C4A46B]">+</span></div>
+              <div class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-[#8A7F72] mt-1">Spaces</div>
+            </div>
+            <div>
+              <div class="font-display-hero text-3xl text-[#C4A46B]"><span class="count-up" data-count-to="100">100</span>%</div>
+              <div class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-[#8A7F72] mt-1">Turnkey</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-4" data-reveal="up" style="--reveal-delay: 280ms">
+            <a class="btn-luxury-primary btn-nudge-arrow inline-flex items-center gap-3 px-7 py-3.5 bg-gradient-to-r from-[#C4A46B] via-[#E2C790] to-[#B38F54] text-[#0A0A0A] font-label-caps text-xs uppercase tracking-[0.22em] font-bold" data-magnetic="0.18" href="./projects.html">
+              <span>Explore Portfolio</span>
+              <span class="material-symbols-outlined text-sm arrow-right">arrow_forward</span>
+            </a>
+            <a class="btn-luxury-outline btn-nudge-arrow inline-flex items-center gap-3 px-7 py-3.5 border border-[#C4A46B]/50 text-[#EED8A1] font-label-caps text-xs uppercase tracking-[0.22em]" data-magnetic="0.18" href="./contact.html">
+              <span>Visit Pune Atelier</span>
+              <span class="material-symbols-outlined text-sm arrow-ne">north_east</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 lg:py-32 bg-[#090909] border-b border-[#342C24]">
+    <div class="max-w-[1560px] mx-auto px-5 sm:px-10 lg:px-14">
+      <div class="max-w-2xl mb-16">
+        <div class="flex items-center gap-3 mb-3" data-reveal="up">
+          <div class="w-6 h-[1px] bg-[#C4A46B]" data-reveal="rule"></div>
+          <span class="font-label-caps text-xs uppercase tracking-[0.28em] text-[#C4A46B]">ATELIER METHODOLOGY</span>
+        </div>
+        <h2 class="font-display-hero text-3xl sm:text-5xl text-[#FAF7F2]" data-reveal="mask">
+          <span class="mask-inner">Four Stages to <span class="italic font-serif text-[#EED8A1]">White-Glove Handover.</span></span>
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="spotlight-card tilt-card bg-[#12100E] border border-[#342C24] hover:border-[#C4A46B]/60 p-8" data-reveal="up" style="--reveal-delay: 40ms">
+          <div class="font-display-hero italic text-3xl text-[#C4A46B] mb-4">01</div>
+          <h3 class="font-display-hero text-xl text-[#FAF7F2] mb-3">Spatial Immersion</h3>
+          <p class="text-sm text-[#A69B8D] font-light leading-relaxed">Site audit, Vastu &amp; structural analysis, and lifestyle curation in our private Koregaon Park lounge.</p>
+        </div>
+        <div class="spotlight-card tilt-card bg-[#12100E] border border-[#342C24] hover:border-[#C4A46B]/60 p-8" data-reveal="up" style="--reveal-delay: 110ms">
+          <div class="font-display-hero italic text-3xl text-[#C4A46B] mb-4">02</div>
+          <h3 class="font-display-hero text-xl text-[#FAF7F2] mb-3">8K Visualization</h3>
+          <p class="text-sm text-[#A69B8D] font-light leading-relaxed">Photorealistic walkthroughs, lighting simulations, and bespoke material moodboards with stone &amp; veneer swatches.</p>
+        </div>
+        <div class="spotlight-card tilt-card bg-[#12100E] border border-[#342C24] hover:border-[#C4A46B]/60 p-8" data-reveal="up" style="--reveal-delay: 180ms">
+          <div class="font-display-hero italic text-3xl text-[#C4A46B] mb-4">03</div>
+          <h3 class="font-display-hero text-xl text-[#FAF7F2] mb-3">Atelier Craft</h3>
+          <p class="text-sm text-[#A69B8D] font-light leading-relaxed">Sub-millimeter millwork, bookmatched Italian marble installation, and MEP orchestration under a single director.</p>
+        </div>
+        <div class="spotlight-card tilt-card bg-[#12100E] border border-[#342C24] hover:border-[#C4A46B]/60 p-8" data-reveal="up" style="--reveal-delay: 250ms">
+          <div class="font-display-hero italic text-3xl text-[#C4A46B] mb-4">04</div>
+          <h3 class="font-display-hero text-xl text-[#FAF7F2] mb-3">Turnkey Handover</h3>
+          <p class="text-sm text-[#A69B8D] font-light leading-relaxed">Art placement, bespoke linen dressing, smart automation calibration, and white-glove key handover.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-[#070707] text-[#9F9689] border-t border-[#342C24] pt-20 pb-12 relative z-10" id="contact-us">
+  <div class="max-w-[1560px] mx-auto px-5 sm:px-10 lg:px-14">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-[#241F1A]" data-reveal="up">
+      <div class="lg:col-span-4"><a class="inline-block mb-6" href="./index.html"><img alt="Swastik Interiors Atelier Pune" class="h-12 w-auto object-contain filter drop-shadow-[0_2px_12px_rgba(196,164,107,0.3)] hover:scale-[1.03] transition-transform duration-300" src="./assets/logo-dark.svg"></a><p class="text-base sm:text-lg text-[#C8BFB3] font-light leading-relaxed max-w-sm mb-6">Swastik Interiors is Pune’s premier interior architecture atelier, dedicated to designing refined penthouse sanctuaries, bespoke estates, and executive suites.</p><div class="font-label-caps text-sm text-[#C4A46B] tracking-[0.24em] uppercase font-medium">Koregaon Park • Pune • Maharashtra</div></div>
+      <div class="lg:col-span-2"><h4 class="font-label-caps text-sm uppercase tracking-[0.26em] text-[#FAF7F2] font-semibold mb-6">Explore</h4><ul class="space-y-3 font-body-md text-base"><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./index.html">Home</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./about.html">About Us</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./services.html">Services</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./projects.html">Projects</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./contact.html">Contact Us</a></li></ul></div>
+      <div class="lg:col-span-3"><h4 class="font-label-caps text-sm uppercase tracking-[0.26em] text-[#FAF7F2] font-semibold mb-6">Expertise</h4><ul class="space-y-3 font-body-md text-base"><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./services.html#residential">Residential Duplex Penthouses</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./services.html#commercial">Commercial &amp; Executive Suites</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./services.html#turnkey">Turnkey Interior Solutions</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./services.html#kitchens">Modular Chef Kitchens &amp; Wine Cellars</a></li><li><a class="footer-link hover:text-[#EED8A1] transition-colors" href="./services.html#bespoke">Bespoke Millwork &amp; Master Suites</a></li></ul></div>
+      <div class="lg:col-span-3"><h4 class="font-label-caps text-sm uppercase tracking-[0.26em] text-[#FAF7F2] font-semibold mb-6">Studio Inquiries</h4><p class="text-base text-[#C8BFB3] leading-relaxed mb-4">Lane 5, North Main Road,<br>Koregaon Park, Pune 411001</p><div class="text-sm sm:text-base font-medium text-[#FAF7F2] mb-2" style="font-size: 13px; line-height: 20px;">+91 98220 95245 / (020) 2615 8899</div><div class="text-base text-[#C4A46B] mb-6 font-medium">info@swastikinteriors.com</div></div>
+    </div>
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-label-caps text-sm tracking-wider text-[#A69B8D]"><div>© 2026 Swastik Interiors. All rights reserved. Designed by <a class="footer-link text-[#C4A46B] hover:text-[#EED8A1] transition-colors" href="https://webtechnoz.com" rel="noopener noreferrer" target="_blank">WebTechnoz.com</a></div><a class="btn-nudge-arrow flex items-center gap-2 text-[#C4A46B] hover:text-[#FAF7F2] transition-colors text-sm" href="#"><span>Back to Top</span><span class="material-symbols-outlined text-sm arrow-up">arrow_upward</span></a></div>
+  </div>
+</footer>
+<script src="./assets/atelier.js"></script>
+</body></html>
